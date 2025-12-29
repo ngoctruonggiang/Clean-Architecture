@@ -1,0 +1,20 @@
+{
+    "name": "personal-task-manager",
+    "version": "1.0.0",
+    "description": "Personal Task Manager System - Clean Architecture Practice",
+    "main": "src/app.js",
+    "scripts": {
+        "start": "node src/app.js",
+        "dev": "node src/app.js"
+    },
+    "keywords": [
+        "clean-architecture",
+        "task-manager"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.18.2",
+        "uuid": "^9.0.0"
+    }
+}
